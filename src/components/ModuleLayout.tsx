@@ -11,6 +11,7 @@ import {
   Wrench,
   ChevronDown,
   ChevronUp,
+  Target,
 } from 'lucide-react';
 import { ModuleId } from '../types/mpi';
 import { PROBLEM_MODULES } from '../data/budidayaData';
@@ -21,6 +22,7 @@ interface ModuleLayoutProps {
   onBackHome: () => void;
   onSelectModule: (id: ModuleId) => void;
   onToggleComplete: (id: ModuleId) => void;
+  onOpenObjectives: () => void;
   children: React.ReactNode;
 }
 
@@ -30,6 +32,7 @@ export const ModuleLayout: React.FC<ModuleLayoutProps> = ({
   onBackHome,
   onSelectModule,
   onToggleComplete,
+  onOpenObjectives,
   children,
 }) => {
   const [showStemDeck, setShowStemDeck] = useState(false);
@@ -144,7 +147,15 @@ export const ModuleLayout: React.FC<ModuleLayoutProps> = ({
               </p>
             </div>
 
-            <div className="shrink-0">
+            <div className="shrink-0 flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                onClick={onOpenObjectives}
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 text-sm font-medium text-emerald-800 bg-emerald-50 border border-emerald-200 rounded-lg hover:bg-emerald-100 transition-colors whitespace-nowrap shrink-0"
+              >
+                <Target className="w-4 h-4" aria-hidden="true" />
+                <span>Tujuan Belajar</span>
+              </button>
               <button
                 type="button"
                 onClick={() => setShowStemDeck((prev) => !prev)}

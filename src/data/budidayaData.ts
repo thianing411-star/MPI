@@ -24,6 +24,11 @@ export const PROBLEM_MODULES: ProblemModuleInfo[] = [
       'Identifikasi morfologi, organ yang dimanfaatkan (rimpang, daun, batang), senyawa bioaktif, dan kecocokan mikroklimat lahan.',
     estimatedMinutes: 10,
     stemFocus: 'Botani & Senyawa Bioaktif',
+    learningObjectives: [
+      'Mengidentifikasi jenis tanaman obat beserta bagian organ yang dimanfaatkan (rimpang, daun, dan batang).',
+      'Menghubungkan senyawa bioaktif tanaman obat dengan manfaat kesehatannya secara ilmiah.',
+      'Menentukan pilihan tanaman obat yang sesuai dengan kondisi cahaya dan luas lahan sekolah.',
+    ],
     stem: {
       science: 'Klasifikasi famili tanaman obat dan senyawa aktif (gingerol, kurkumin, aloin, minyak atsiri).',
       technology: 'Penggunaan kunci determinasi digital dan alat pengukur intensitas cahaya (lux meter).',
@@ -41,6 +46,11 @@ export const PROBLEM_MODULES: ProblemModuleInfo[] = [
       'Simulasi komposisi tanah gembur, kompos organik, dan sekam bakar serta perhitungan volume silinder polybag.',
     estimatedMinutes: 12,
     stemFocus: 'Porositas, pH Tanah & Volume',
+    learningObjectives: [
+      'Merancang komposisi campuran tanah gembur, kompos, dan sekam bakar agar porositas serta pH tanah optimal.',
+      'Menjelaskan fungsi lapisan drainase di dasar polybag untuk mencegah pembusukan akar.',
+      'Menghitung volume media tanam dalam liter menggunakan rumus tabung (V = π × r² × t).',
+    ],
     stem: {
       science: 'Sifat fisika-kimia tanah: porositas, aerasi akar, pH netral (6,0–7,0), dan unsur hara organik.',
       technology: 'Pemanfaatan sensor pH tanah dan proses pirolisis sederhana untuk membuat sekam bakar.',
@@ -58,6 +68,11 @@ export const PROBLEM_MODULES: ProblemModuleInfo[] = [
       'Perancangan tata letak bedengan, orientasi mata tunas rimpang dan setek batang, serta kalkulasi populasi tanaman.',
     estimatedMinutes: 12,
     stemFocus: 'Geometri Jarak Tanam & Vegetatif',
+    learningObjectives: [
+      'Memilih teknik perbanyakan vegetatif (rimpang, setek batang, atau anakan) sesuai jenis tanaman.',
+      'Mengatur jarak tanam dan kedalaman lubang tanam yang tepat serta posisi mata tunas menghadap atas.',
+      'Menghitung jumlah populasi bibit maksimal yang dapat ditanam pada luas bedengan tertentu.',
+    ],
     stem: {
       science: 'Pertumbuhan vegetatif tunas apikal dan lateral pada rimpang, setek batang, serta anakan.',
       technology: 'Pembuatan alat ukur jarak tanam sederhana (ajir/mal tanam) dan label identifikasi tanaman.',
@@ -75,6 +90,11 @@ export const PROBLEM_MODULES: ProblemModuleInfo[] = [
       'Simulasi penyiraman presisi, pemupukan organik cair, mulsa penahan penguapan, dan pestisida nabati ramah lingkungan.',
     estimatedMinutes: 15,
     stemFocus: 'Fisiologi Tumbuhan & Pengendalian Hayati',
+    learningObjectives: [
+      'Mengatur volume penyiraman dan dosis pupuk organik cair sesuai kebutuhan fase pertumbuhan.',
+      'Menerapkan rekayasa mulsa dan penyiangan gulma untuk menjaga kelembapan tanah tetap stabil.',
+      'Mengendalikan serangan hama kutu daun secara aman menggunakan pestisida nabati ramah lingkungan.',
+    ],
     stem: {
       science: 'Proses fotosintesis, transpirasi daun, kebutuhan air tanah, dan interaksi hama-predator alami.',
       technology: 'Pemanfaatan sensor kelembapan tanah serta pembuatan ekstrak pestisida nabati bawang putih/nimba.',
@@ -92,6 +112,11 @@ export const PROBLEM_MODULES: ProblemModuleInfo[] = [
       'Penentuan umur panen fisiologis, pemilihan metode pengeringan suhu terkontrol, dan kalkulasi rendemen bobot.',
     estimatedMinutes: 12,
     stemFocus: 'Pascapanen, Suhu Pengeringan & Rendemen',
+    learningObjectives: [
+      'Mengenali ciri morfologi dan umur panen optimal agar kadar senyawa aktif rimpang maksimal.',
+      'Memilih metode pengeringan suhu terkontrol yang higienis tanpa merusak zat aktif tanaman.',
+      'Menghitung persentase rendemen simplisia dan estimasi nilai ekonomi hasil panen.',
+    ],
     stem: {
       science: 'Akumulasi metabolit sekunder menjelang panen dan stabilitas senyawa aktif terhadap panas.',
       technology: 'Pengeringan terkontrol (angin-angin vs oven 45°C) dan pengemasan kedap kelembapan.',
