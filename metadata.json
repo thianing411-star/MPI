@@ -1,0 +1,6 @@
+{
+  "name": "Budidaya Tanaman Obat - MPI STEM Prakarya Kelas VIII",
+  "description": "Media Pembelajaran Interaktif (MPI) berbasis STEM berbahasa Indonesia untuk materi Budidaya Tanaman Obat mata pelajaran Prakarya SMP Kelas VIII.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
